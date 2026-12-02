@@ -310,17 +310,6 @@ O arquivo `Relatorio_ImobiliaMais.docx` contém o relatório solicitado pela ati
 > **Atenção:** antes de entregar, preencha no relatório o seu **nome completo** e **RA**.
 
 ---
-
-## 👨‍💻 Autor
-
-Projeto acadêmico desenvolvido para a atividade **N2** da disciplina.
-
-Preencha no relatório:
-- **Nome completo:** _Kauan Lucas Morbidelli Poliszuk Pereira_
-- **RA:** _15423_
-
----
-
 ## 📷 Demonstração esperada
 
 Ao iniciar o bot no Telegram, o usuário deve visualizar um menu semelhante a este:
