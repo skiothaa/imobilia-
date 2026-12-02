@@ -316,8 +316,8 @@ O arquivo `Relatorio_ImobiliaMais.docx` contém o relatório solicitado pela ati
 Projeto acadêmico desenvolvido para a atividade **N2** da disciplina.
 
 Preencha no relatório:
-- **Nome completo:** _[seu nome aqui]_
-- **RA:** _[seu RA aqui]_
+- **Nome completo:** _Kauan Lucas Morbidelli Poliszuk Pereira_
+- **RA:** _15423_
 
 ---
 
